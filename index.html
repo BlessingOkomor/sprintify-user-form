@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Supabase Form</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Supabase CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+  <div class="container">
+    <form id="userForm">
+      <h2>Create User</h2>
+
+      <input type="email" id="email" placeholder="Enter email" required>
+
+      <input type="text" id="phone" placeholder="Enter phone number" required>
+
+      <input type="password" id="password" placeholder="Enter password" required>
+
+      <button type="submit">Submit</button>
+
+      <p id="message"></p>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
